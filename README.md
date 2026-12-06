@@ -1,4 +1,4 @@
-# TwinCamCaptureFor3D
+# TwinCamCaptureFor3D.Cs
 
 同じWebカメラを二つPCに接続して、同時に描画品から縦横の位置を手動で合わせて  
 同時に画像・動画として保存し、立体視用の素材を作るソフト。  
