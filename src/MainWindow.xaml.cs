@@ -11,12 +11,12 @@ using OpenCvSharp;
 using OpenCvSharp.WpfExtensions;
 using System.Windows.Media.Imaging;
 
-namespace TwinCamCaptureFor3D
+namespace TwinCamCaptureFor3D.Cs
 {
     public partial class MainWindow : System.Windows.Window
     {
-        private const string AppVersion = "1.0.2";
-        private const string AppTitle = "TwinCamCaptureFor3D (3D立体視用デュアルカメラレコーダー)";
+        private const string AppVersion = "1.0.3";
+        private const string AppTitle = "TwinCamCaptureFor3D.Cs (3D立体視用デュアルカメラレコーダー)";
 
         private VideoCapture? _leftCapture;
         private VideoWriter? _leftWriter;

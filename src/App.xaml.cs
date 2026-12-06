@@ -2,7 +2,7 @@
 using System.Data;
 using System.Windows;
 
-namespace WebCamApp;
+namespace TwinCamCaptureFor3D.Cs;
 
 /// <summary>
 /// Interaction logic for App.xaml
